@@ -79,7 +79,7 @@ st.pyplot(fig)
 
 st.markdown(
     "<p style='font-size: 12px; color: gray; text-align: center; margin-top: 32px;'>"
-    "Người tạo ứng dụng: Họ và tên sinh viên: Lê Dương Tuyết Nhi — MSSV: 082308005237
+    "Người tạo ứng dụng: Họ và tên sinh viên: Lê Dương Tuyết Nhi — MSSV: 082308005237"
     "</p>",
     unsafe_allow_html=True,
 )
